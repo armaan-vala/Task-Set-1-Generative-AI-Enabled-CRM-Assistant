@@ -1,0 +1,98 @@
+[
+    {
+        "lead_id": "TEST_USER_001",
+        "action_taken": "test_action",
+        "reason": "Just testing file creation",
+        "timestamp": "2025-12-28 18:04:39"
+    },
+    {
+        "lead_id": "L1024",
+        "input_context": {
+            "lead_id": "L1024",
+            "lead_stage": "Contacted",
+            "days_since_last_activity": 5,
+            "email_replied": false,
+            "call_attempts": 2,
+            "lead_score": "High"
+        },
+        "ai_decision": {
+            "decision": "Send a follow-up email to the lead",
+            "reason": "The lead has not replied to the previous email and it has been more than 3 days since the last activity",
+            "action_taken": "send_followup_email"
+        },
+        "tool_output": "📧 Email sent to lead L1024 reminding them to reply.",
+        "timestamp": "2025-12-28 18:16:59"
+    },
+    {
+        "lead_id": "LEAD_001",
+        "input_context": {
+            "lead_id": "LEAD_001",
+            "lead_stage": "New Interest",
+            "days_since_last_activity": 1,
+            "email_replied": true,
+            "call_attempts": 0,
+            "lead_score": "High"
+        },
+        "ai_decision": {
+            "decision": "No action needed at this time",
+            "reason": "Lead has recently been active and has a high lead score, but no follow-up email is needed since they have already replied, and a call has not been attempted yet",
+            "action_taken": "schedule_call"
+        },
+        "tool_output": "📞 Call scheduled for lead LEAD_001 in calendar.",
+        "timestamp": "2025-12-28 18:18:04"
+    },
+    {
+        "lead_id": "LEAD_003",
+        "input_context": {
+            "lead_id": "LEAD_003",
+            "lead_stage": "Ghosted",
+            "days_since_last_activity": 12,
+            "email_replied": false,
+            "call_attempts": 5,
+            "lead_score": "Low"
+        },
+        "ai_decision": {
+            "decision": "Lead is inactive and has exceeded call attempts",
+            "reason": "Days since last activity is greater than 10 and call attempts are 5 or more",
+            "action_taken": "mark_lead_cold"
+        },
+        "tool_output": "❄️ Lead LEAD_003 marked as COLD (Archived).",
+        "timestamp": "2025-12-28 18:18:33"
+    },
+    {
+        "lead_id": "LEAD_004",
+        "input_context": {
+            "lead_id": "LEAD_004",
+            "lead_stage": "Negotiation",
+            "days_since_last_activity": 2,
+            "email_replied": true,
+            "call_attempts": 4,
+            "lead_score": "High"
+        },
+        "ai_decision": {
+            "decision": "No action needed at this time",
+            "reason": "The lead has replied to an email and is in the negotiation stage, with recent activity and a high lead score, but call attempts are high and days since last activity is low, so no action is required",
+            "action_taken": "None"
+        },
+        "tool_output": "Error: Tool 'None' not found.",
+        "timestamp": "2025-12-28 18:18:50"
+    },
+    {
+        "lead_id": "LEAD_047",
+        "input_context": {
+            "lead_id": "LEAD_047",
+            "lead_stage": "Proposal Sent",
+            "days_since_last_activity": 1,
+            "email_replied": true,
+            "call_attempts": 3,
+            "lead_score": "High"
+        },
+        "ai_decision": {
+            "decision": "No action needed at this time",
+            "reason": "The lead has replied to an email and is in the proposal sent stage, with recent activity and a high lead score, but has reached the call attempt limit",
+            "action_taken": "notify_manager"
+        },
+        "tool_output": "👨‍💼 Manager notified about escalation for lead LEAD_047.",
+        "timestamp": "2025-12-28 18:19:52"
+    }
+]
