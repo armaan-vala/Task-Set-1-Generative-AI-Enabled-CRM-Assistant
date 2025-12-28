@@ -1,6 +1,6 @@
 # AI-Powered CRM Assistant & Decision Engine
 
-This project is an AI-driven CRM solution built with **FastAPI** and **Groq (Llama 3)**. It automates lead analysis and decision-making for sales teams.
+This project is an AI-driven CRM solution built with **FastAPI** and **Groq**. It automates lead analysis and decision-making for sales teams.
 
 ## 🚀 Features
 
@@ -43,7 +43,7 @@ crm_project/
 
 1. **Clone the Repository**
 ```
-git clone <your-repo-url>
+git clone https://github.com/armaan-vala/Task-Set-1-Generative-AI-Enabled-CRM-Assistant
 cd crm_project
 ```
 
